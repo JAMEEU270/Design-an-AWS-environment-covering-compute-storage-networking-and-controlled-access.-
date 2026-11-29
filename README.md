@@ -1,0 +1,2 @@
+# Design-an-AWS-environment-covering-compute-storage-networking-and-controlled-access.-
+Designed a secure, scalable AWS cloud architecture for a training portal, incorporating VPC networking, ECS Fargate, Amazon RDS, private S3 storage, IAM least-privilege access controls, MFA, and network security policies. Includes an architecture diagram, technical design report, sample IAM policy, and security verification plan.
